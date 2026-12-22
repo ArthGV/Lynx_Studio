@@ -1,0 +1,409 @@
+{
+  "view": {
+    "type": "Table",
+    "total": 0,
+    "hidden": 0,
+    "columns": [
+      {
+        "name": "id",
+        "type": "Void",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "0"
+            },
+            {
+              "label": "Distinct",
+              "value": "0"
+            }
+          ],
+          "bars": []
+        }
+      },
+      {
+        "name": "customer",
+        "type": "Void",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "0"
+            },
+            {
+              "label": "Distinct",
+              "value": "0"
+            }
+          ],
+          "bars": []
+        }
+      },
+      {
+        "name": "region",
+        "type": "Void",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "0"
+            },
+            {
+              "label": "Distinct",
+              "value": "0"
+            }
+          ],
+          "bars": []
+        }
+      },
+      {
+        "name": "price",
+        "type": "Void",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "0"
+            },
+            {
+              "label": "Distinct",
+              "value": "0"
+            }
+          ],
+          "bars": []
+        }
+      },
+      {
+        "name": "paid",
+        "type": "Void",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "0"
+            },
+            {
+              "label": "Distinct",
+              "value": "0"
+            }
+          ],
+          "bars": []
+        }
+      }
+    ],
+    "rows": [
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "1",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Ida",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "North",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "10",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "2",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Noor",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "South",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "200",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "3",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Sam",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "North",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "300",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "false",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "4",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Leo",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "East",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "85",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "5",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Mia",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "South",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "140",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "6",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Omar",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "West",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "60",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "false",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "7",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "June",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "North",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "420",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "8",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Kai",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "East",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "95",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "9",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Ada",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "West",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "180",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "false",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "10",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Ravi",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "South",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "35",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      }
+    ]
+  },
+  "changed": true,
+  "printed": "",
+  "output": null,
+  "error": {
+    "kind": "Error",
+    "line": null,
+    "message": "cannot write a table with no rows to .csv"
+  }
+}

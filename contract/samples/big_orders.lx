@@ -1,0 +1,5 @@
+// keep the orders above 100
+orders: read 'sales.csv'
+big: where orders 'price' > 100
+>> big
+write big, 'big_orders.csv'

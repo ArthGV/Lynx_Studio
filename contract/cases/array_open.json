@@ -1,0 +1,53 @@
+{
+  "view": {
+    "type": "Array",
+    "total": 4,
+    "hidden": 0,
+    "items": [
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Text",
+            "text": "North",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Text",
+            "text": "South",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Text",
+            "text": "East",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Text",
+            "text": "West",
+            "old": null
+          }
+        ]
+      }
+    ]
+  },
+  "changed": false,
+  "printed": "",
+  "output": "North,South,East,West",
+  "error": null
+}

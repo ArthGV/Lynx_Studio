@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lynx-studio-engine"
+version = "0.1.0"
+requires-python = ">=3.12"
+# A direct reference on purpose: a bare `lynx` could resolve to an unrelated package on PyPI.
+dependencies = ["lynx @ git+https://github.com/ArthGV/Lynx@79aeba61bab2f6151729720de06e15443352b7a7"]
+
+[project.optional-dependencies]
+dev = ["pytest", "mypy", "ruff"]
+
+[tool.setuptools]
+packages = ["lynx_studio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "SIM", "PIE", "RUF"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+
+[[tool.mypy.overrides]]
+module = ["lynx.*"]
+ignore_missing_imports = true
+follow_untyped_imports = true

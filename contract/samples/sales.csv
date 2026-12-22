@@ -1,0 +1,11 @@
+id,customer,region,price,paid
+1,Ida,North,10,true
+2,Noor,South,200,true
+3,Sam,North,300,false
+4,Leo,East,85,true
+5,Mia,South,140,true
+6,Omar,West,60,false
+7,June,North,420,true
+8,Kai,East,95,true
+9,Ada,West,180,false
+10,Ravi,South,35,true

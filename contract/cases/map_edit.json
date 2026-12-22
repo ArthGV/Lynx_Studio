@@ -1,0 +1,82 @@
+{
+  "view": {
+    "type": "Map",
+    "entries": [
+      {
+        "key": "name",
+        "value": {
+          "type": "Text",
+          "text": "Weekly report"
+        },
+        "old": null,
+        "change": "same",
+        "entries": null
+      },
+      {
+        "key": "source",
+        "value": {
+          "type": "Text",
+          "text": "sales.csv"
+        },
+        "old": null,
+        "change": "same",
+        "entries": null
+      },
+      {
+        "key": "retries",
+        "value": {
+          "type": "Number",
+          "text": "5"
+        },
+        "old": "3",
+        "change": "changed",
+        "entries": null
+      },
+      {
+        "key": "notify",
+        "value": {
+          "type": "Boolean",
+          "text": "true"
+        },
+        "old": null,
+        "change": "same",
+        "entries": null
+      },
+      {
+        "key": "limits",
+        "value": {
+          "type": "Map",
+          "text": "{ min: 10; max: 500 }"
+        },
+        "old": null,
+        "change": "same",
+        "entries": [
+          {
+            "key": "min",
+            "value": {
+              "type": "Number",
+              "text": "10"
+            },
+            "old": null,
+            "change": "same",
+            "entries": null
+          },
+          {
+            "key": "max",
+            "value": {
+              "type": "Number",
+              "text": "500"
+            },
+            "old": "300",
+            "change": "changed",
+            "entries": null
+          }
+        ]
+      }
+    ]
+  },
+  "changed": true,
+  "printed": "",
+  "output": "'name': 'Weekly report'\n'source': 'sales.csv'\n'retries': 5\n'notify': true\n'limits':\n  'min': 10\n  'max': 500\n",
+  "error": null
+}

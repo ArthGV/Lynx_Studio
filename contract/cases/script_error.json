@@ -1,0 +1,11 @@
+{
+  "view": null,
+  "changed": false,
+  "printed": "",
+  "output": null,
+  "error": {
+    "kind": "SyntaxError",
+    "line": 2,
+    "message": "unexpected NEWLINE"
+  }
+}

@@ -1,0 +1,9 @@
+kind,from,to,value
+node,Ida,,Lead
+node,Noor,,Analyst
+node,Sam,,Data
+node,Leo,,Intern
+edge,Ida,Noor,leads
+edge,Ida,Sam,leads
+edge,Noor,Leo,mentors
+edge,Sam,Leo,helps

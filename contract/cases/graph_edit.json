@@ -1,0 +1,108 @@
+{
+  "view": {
+    "type": "Graph",
+    "nodes": [
+      {
+        "id": "Ida",
+        "value": {
+          "type": "Text",
+          "text": "Lead"
+        },
+        "old": null,
+        "change": "same"
+      },
+      {
+        "id": "Noor",
+        "value": {
+          "type": "Text",
+          "text": "Analyst"
+        },
+        "old": null,
+        "change": "same"
+      },
+      {
+        "id": "Sam",
+        "value": {
+          "type": "Text",
+          "text": "Data"
+        },
+        "old": null,
+        "change": "same"
+      },
+      {
+        "id": "Leo",
+        "value": {
+          "type": "Text",
+          "text": "Intern"
+        },
+        "old": null,
+        "change": "same"
+      },
+      {
+        "id": "Mia",
+        "value": {
+          "type": "Text",
+          "text": "Design"
+        },
+        "old": null,
+        "change": "added"
+      }
+    ],
+    "edges": [
+      {
+        "from": "Ida",
+        "to": "Noor",
+        "value": {
+          "type": "Text",
+          "text": "leads"
+        },
+        "old": null,
+        "change": "same"
+      },
+      {
+        "from": "Ida",
+        "to": "Sam",
+        "value": {
+          "type": "Text",
+          "text": "leads"
+        },
+        "old": null,
+        "change": "same"
+      },
+      {
+        "from": "Noor",
+        "to": "Leo",
+        "value": {
+          "type": "Text",
+          "text": "mentors"
+        },
+        "old": null,
+        "change": "same"
+      },
+      {
+        "from": "Sam",
+        "to": "Leo",
+        "value": {
+          "type": "Text",
+          "text": "mentors"
+        },
+        "old": "helps",
+        "change": "changed"
+      },
+      {
+        "from": "Leo",
+        "to": "Mia",
+        "value": {
+          "type": "Void",
+          "text": "void"
+        },
+        "old": null,
+        "change": "added"
+      }
+    ]
+  },
+  "changed": true,
+  "printed": "",
+  "output": "kind,from,to,value\nnode,Ida,,Lead\nnode,Noor,,Analyst\nnode,Sam,,Data\nnode,Leo,,Intern\nnode,Mia,,Design\nedge,Ida,Noor,leads\nedge,Ida,Sam,leads\nedge,Noor,Leo,mentors\nedge,Sam,Leo,mentors\nedge,Leo,Mia,void\n",
+  "error": null
+}

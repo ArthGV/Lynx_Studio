@@ -1,0 +1,17 @@
+{
+  "view": {
+    "type": "Number",
+    "value": {
+      "type": "Number",
+      "text": "5"
+    }
+  },
+  "changed": true,
+  "printed": "",
+  "output": null,
+  "error": {
+    "kind": "TypeError",
+    "line": null,
+    "message": "a value of type Number writes to .txt, not .csv"
+  }
+}

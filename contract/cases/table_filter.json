@@ -1,0 +1,485 @@
+{
+  "view": {
+    "type": "Table",
+    "total": 5,
+    "hidden": 0,
+    "columns": [
+      {
+        "name": "id",
+        "type": "Number",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "5"
+            },
+            {
+              "label": "Distinct",
+              "value": "5"
+            },
+            {
+              "label": "Lowest",
+              "value": "2"
+            },
+            {
+              "label": "Highest",
+              "value": "9"
+            },
+            {
+              "label": "Average",
+              "value": "5.2"
+            }
+          ],
+          "bars": [
+            {
+              "label": "2 to 3.75",
+              "count": 2
+            },
+            {
+              "label": "3.75 to 5.5",
+              "count": 1
+            },
+            {
+              "label": "5.5 to 7.25",
+              "count": 1
+            },
+            {
+              "label": "7.25 to 9",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "customer",
+        "type": "Text",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "5"
+            },
+            {
+              "label": "Distinct",
+              "value": "5"
+            }
+          ],
+          "bars": []
+        }
+      },
+      {
+        "name": "region",
+        "type": "Text",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "5"
+            },
+            {
+              "label": "Distinct",
+              "value": "3"
+            }
+          ],
+          "bars": [
+            {
+              "label": "South",
+              "count": 2
+            },
+            {
+              "label": "North",
+              "count": 2
+            },
+            {
+              "label": "West",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "price",
+        "type": "Number",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "5"
+            },
+            {
+              "label": "Distinct",
+              "value": "5"
+            },
+            {
+              "label": "Lowest",
+              "value": "140"
+            },
+            {
+              "label": "Highest",
+              "value": "420"
+            },
+            {
+              "label": "Average",
+              "value": "248"
+            }
+          ],
+          "bars": [
+            {
+              "label": "140 to 210",
+              "count": 3
+            },
+            {
+              "label": "210 to 280",
+              "count": 0
+            },
+            {
+              "label": "280 to 350",
+              "count": 1
+            },
+            {
+              "label": "350 to 420",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "paid",
+        "type": "Boolean",
+        "change": "same",
+        "summary": {
+          "facts": [
+            {
+              "label": "Rows",
+              "value": "5"
+            },
+            {
+              "label": "Distinct",
+              "value": "2"
+            }
+          ],
+          "bars": [
+            {
+              "label": "true",
+              "count": 3
+            },
+            {
+              "label": "false",
+              "count": 2
+            }
+          ]
+        }
+      }
+    ],
+    "rows": [
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "1",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Ida",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "North",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "10",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "2",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Noor",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "South",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "200",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "3",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Sam",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "North",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "300",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "false",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "4",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Leo",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "East",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "85",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "5",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Mia",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "South",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "140",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "6",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Omar",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "West",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "60",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "false",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "7",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "June",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "North",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "420",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "8",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Kai",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "East",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "95",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "same",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "9",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Ada",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "West",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "180",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "false",
+            "old": null
+          }
+        ]
+      },
+      {
+        "change": "removed",
+        "cells": [
+          {
+            "type": "Number",
+            "text": "10",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "Ravi",
+            "old": null
+          },
+          {
+            "type": "Text",
+            "text": "South",
+            "old": null
+          },
+          {
+            "type": "Number",
+            "text": "35",
+            "old": null
+          },
+          {
+            "type": "Boolean",
+            "text": "true",
+            "old": null
+          }
+        ]
+      }
+    ]
+  },
+  "changed": true,
+  "printed": "",
+  "output": "id,customer,region,price,paid\n2,Noor,South,200,true\n3,Sam,North,300,false\n5,Mia,South,140,true\n7,June,North,420,true\n9,Ada,West,180,false\n",
+  "error": null
+}

@@ -1,0 +1,7 @@
+name: Weekly report
+source: sales.csv
+retries: 3
+notify: true
+limits:
+  min: 10
+  max: 300
