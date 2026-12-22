@@ -30,15 +30,16 @@ enum ContentType: String, Sendable {
     }
 }
 
-/// A folder, or a file Lynx can open.
+/// A folder or a file. Only files with a `kind` can be opened.
 struct FileNode: Identifiable, Equatable, Sendable {
     let url: URL
-    /// `nil` for a folder.
+    /// `nil` for a folder, and for a file Lynx cannot open.
     let kind: FileKind?
     let content: ContentType?
     /// `nil` for a file.
     let children: [FileNode]?
 
+    var isFolder: Bool { children != nil }
     var id: URL { url }
     var name: String { url.lastPathComponent }
     /// This file, or every file under this folder.
@@ -46,25 +47,25 @@ struct FileNode: Identifiable, Equatable, Sendable {
 }
 
 enum FileTree {
-    /// Folders first, then files, each in Finder's order. Hidden and unknown files are left out.
+    /// Folders first, then files, each in Finder's order. Hidden files are left out.
     static func scan(_ folder: URL) -> [FileNode] {
         let keys: [URLResourceKey] = [.isDirectoryKey, .isSymbolicLinkKey]
         let urls = try? FileManager.default.contentsOfDirectory(
             at: folder, includingPropertiesForKeys: keys, options: .skipsHiddenFiles
         )
-        let nodes = (urls ?? []).compactMap { url -> FileNode? in
+        let nodes = (urls ?? []).map { url in
             let values = try? url.resourceValues(forKeys: Set(keys))
             if values?.isDirectory == true, values?.isSymbolicLink != true {
                 return FileNode(url: url.standardizedFileURL, kind: nil, content: nil, children: scan(url))
             }
-            guard let kind = FileKind(url) else { return nil }
-            let content = ContentType.guess(url, kind: kind)
+            let kind = FileKind(url)
+            let content = kind.map { ContentType.guess(url, kind: $0) }
             return FileNode(url: url.standardizedFileURL, kind: kind, content: content, children: nil)
         }
         return nodes.sorted { a, b in
-            (a.kind == nil) == (b.kind == nil)
+            a.isFolder == b.isFolder
                 ? a.name.localizedStandardCompare(b.name) == .orderedAscending
-                : a.kind == nil
+                : a.isFolder
         }
     }
 }

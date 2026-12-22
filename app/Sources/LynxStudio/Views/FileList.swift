@@ -21,12 +21,12 @@ struct FileList: View {
 private struct FileRow: View {
     let workspace: Workspace
     let node: FileNode
-    @State private var isOpen = true
+    @State private var isOpen = false
     @Environment(\.accent) private var accent
 
     var body: some View {
         if let children = node.children {
-            row(symbol: isOpen ? "chevron.down" : "chevron.right", isSelected: false) { isOpen.toggle() }
+            row(symbol: isOpen ? "chevron.down" : "chevron.right", iconColor: Theme.dim) { isOpen.toggle() }
             if isOpen {
                 VStack(alignment: .leading, spacing: 2) {
                     ForEach(children) { FileRow(workspace: workspace, node: $0) }
@@ -34,14 +34,19 @@ private struct FileRow: View {
                 .padding(.leading, 14)
             }
         } else {
-            row(symbol: symbol, isSelected: workspace.selection == node.url) { workspace.select(node) }
+            let content = workspace.content(of: node)
+            row(symbol: content.symbol, iconColor: content?.color ?? Theme.dim, isSelected: workspace.selection == node.url) {
+                workspace.select(node)
+            }
+            .disabled(node.kind == nil)
         }
     }
 
-    private func row(symbol: String, isSelected: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
+    private func row(symbol: String, iconColor: Color, isSelected: Bool = false, action: @escaping () -> Void) -> some View {
+        let canOpen = node.isFolder || node.kind != nil
+        return Button(action: action) {
             HStack(spacing: 8) {
-                Image(systemName: symbol).font(Theme.small).frame(width: 16)
+                Image(systemName: symbol).font(Theme.small).frame(width: 16).foregroundStyle(isSelected ? accent.onFill : iconColor)
                 Text(node.name).lineLimit(1).truncationMode(.middle)
                 Spacer(minLength: 0)
                 if workspace.hasChanges(node) {
@@ -50,22 +55,25 @@ private struct FileRow: View {
             }
             .padding(.horizontal, 10)
             .frame(height: 30)
-            .foregroundStyle(isSelected ? accent.onFill : Theme.ink)
+            .foregroundStyle(isSelected ? accent.onFill : canOpen ? Theme.ink : Theme.dim)
             .background(isSelected ? accent.fill : .clear, in: .rect(cornerRadius: 7))
             .contentShape(.rect)
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
     }
+}
 
-    private var symbol: String {
-        switch workspace.content(of: node) {
+private extension ContentType? {
+    var symbol: String {
+        switch self {
         case .table: "tablecells"
         case .graph: "point.3.connected.trianglepath.dotted"
         case .map: "list.bullet.indent"
         case .array: "list.number"
         case .script: "chevron.left.forwardslash.chevron.right"
-        case .text, nil: "doc.text"
+        case .text: "doc.text"
+        case nil: "doc"
         }
     }
 }

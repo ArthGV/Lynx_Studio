@@ -4,15 +4,16 @@ import Testing
 @testable import LynxStudio
 
 @Suite struct FilesTests {
-    @Test func theTreeShowsWhatLynxCanOpen() throws {
+    @Test func theTreeShowsEveryFileThatIsNotHidden() throws {
         let folder = try makeProject()
         try FileManager.default.createDirectory(at: folder.appending(path: "zed"), withIntermediateDirectories: true)
         for name in ["zed/deep.csv", ".hidden.csv", "photo.png"] { try Data("a\n1\n".utf8).write(to: folder.appending(path: name)) }
 
         let tree = FileTree.scan(folder)
-        #expect(tree.map(\.name) == ["zed", "big_orders.lx", "regions.csv", "report.yaml", "sales.csv", "team.csv"])
+        #expect(tree.map(\.name) == ["zed", "big_orders.lx", "photo.png", "regions.csv", "report.yaml", "sales.csv", "team.csv"])
         #expect(tree[0].children?.map(\.name) == ["deep.csv"])
-        #expect(tree.dropFirst().map(\.content) == [.script, .array, .map, .table, .graph])
+        #expect(tree.dropFirst().map(\.content) == [.script, nil, .array, .map, .table, .graph])
+        #expect(tree.filter { $0.kind == nil }.map(\.name) == ["zed", "photo.png"])
     }
 
     @Test(arguments: [

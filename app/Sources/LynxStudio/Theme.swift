@@ -58,6 +58,20 @@ extension Color {
     }
 }
 
+extension ContentType {
+    /// The colour of its icon in the file list.
+    var color: Color {
+        switch self {
+        case .table: Color(hex: 0x1F8A4C)
+        case .graph: Color(hex: 0x8944AB)
+        case .map: Color(hex: 0xC25E00)
+        case .array: Color(hex: 0x0B7F8C)
+        case .text: Color(hex: 0xB8336A)
+        case .script: Accent.running.fill
+        }
+    }
+}
+
 extension Change {
     var isMarked: Bool { self != .same }
 }
